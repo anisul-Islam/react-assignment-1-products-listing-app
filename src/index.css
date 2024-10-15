@@ -56,6 +56,12 @@ img {
   background-color: #2c2c2c;
   display: flex;
   flex-direction: column;
+  margin: 10px 10px;
+  padding: 10px;
+  justify-content: center;
+  align-items: center;
+  width: 480px;
+  height: auto;
 }
 .product__img {
 }
@@ -75,6 +81,9 @@ img {
 .product__title {
   color: white;
   font-family: 'Roboto', sans-serif;
+}
+.product__category{
+  color: rgb(234, 213, 175);
 }
 .product__price {
   color: orange;
