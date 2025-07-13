@@ -85,10 +85,10 @@ const products = [
 
 const App = () => {
   return (
-    <div>
+    <>
       <h1 className="title">BD Store</h1>
-      <Products  />
-    </div>
+      <Products products={products} />
+    </>
   );
 };
 
