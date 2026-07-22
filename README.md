@@ -17,3 +17,4 @@
 - part 3: In the Products component map the Product component based on the products data (point: 2)
 - part 4: Make all the necessary adjustment (styles, accessing props value etc.) in the Product component (point: 1)
 - finally check the project demo and try to match your one as much as possible
+### [Click here to see the project solution](https://products-listing-1hwub2b9d-anjoom.vercel.app/)
